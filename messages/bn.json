@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "title": "StackLens — দেখে শিখুন",
+    "description": "JavaScript, Next.js ও আরও অনেক কিছু — ছবি ও অ্যানিমেশন দিয়ে সহজে শেখা।"
+  },
+  "nav": {
+    "home": "হোম",
+    "learn": "শিখুন",
+    "javascript": "JavaScript",
+    "docker": "Docker",
+    "roadmap": "রোডম্যাপ",
+    "tracks": "কোর্সগুলো"
+  },
+  "hero": {
+    "brand": "StackLens",
+    "headline": "দেখে বুঝুন, সহজে মনে রাখুন",
+    "sub": "প্রতিটি বিষয় ছোট গল্প, অ্যানিমেশন আর অনুশীলন দিয়ে — আগে বাংলায়, চাইলে English-এ।",
+    "ctaPrimary": "Docker শুরু করুন",
+    "ctaSecondary": "রোডম্যাপ দেখুন"
+  },
+  "tracks": {
+    "title": "কী কী শিখবেন",
+    "subtitle": "ছবি ও ফ্লো দিয়ে ধাপে ধাপে শিখুন",
+    "js": {
+      "title": "JavaScript",
+      "desc": "শুরু থেকে এগিয়ে — ২০টি মডিউল, ১৪০টি টপিক",
+      "status": "এখনই আছে"
+    },
+    "next": {
+      "title": "Next.js",
+      "desc": "ওয়েব অ্যাপ বানানোর আধুনিক উপায়",
+      "status": "শীঘ্রই"
+    },
+    "system": {
+      "title": "System Design",
+      "desc": "বড় সিস্টেম কীভাবে সাজায় — ছবি দিয়ে",
+      "status": "শীঘ্রই"
+    },
+    "docker": {
+      "title": "Docker",
+      "desc": "শুরু থেকে প্রোডাকশন — ২০টি মডিউল, ২৫০টি টপিক",
+      "status": "এখনই আছে"
+    }
+  },
+  "learn": {
+    "jsTitle": "JavaScript রোডম্যাপ",
+    "jsSubtitle": "সঠিক ক্রমে দেখে শিখুন — প্রতি মডিউলে ছোট প্রজেক্ট ও টেস্ট",
+    "dockerTitle": "Docker রোডম্যাপ",
+    "dockerSubtitle": "কন্টেইনার শুরু থেকে প্রোডাকশন — Compose, সিকিউরিটি, CI/CD ও অর্কেস্ট্রেশন পরিচিতি",
+    "expectedOutput": "যেমন আউটপুট দেখবেন",
+    "commandDetails": "কমান্ডের বিস্তারিত",
+    "internalChanges": "Docker ভিতরে কী করে",
+    "cleanup": "নিরাপদে পরিষ্কার",
+    "dockerfileLesson": "Dockerfile পাঠ",
+    "composeLesson": "Compose পাঠ",
+    "folderStructure": "ফোল্ডার কাঠামো",
+    "brokenExample": "ভাঙা উদাহরণ",
+    "security": "সিকিউরিটি নোট",
+    "requirements": "প্রয়োজনীয়তা",
+    "validation": "যাচাই ধাপ",
+    "failureScenarios": "সাধারণ ব্যর্থতা",
+    "context": {
+      "development": "ডেভ ফোকাস",
+      "production": "প্রোডাকশন ফোকাস",
+      "both": "ডেভ + প্রোডাকশন"
+    },
+    "modules": "মডিউল",
+    "topics": "টপিক",
+    "hours": "ঘণ্টা",
+    "startModule": "শুরু করুন",
+    "continue": "এগিয়ে যান",
+    "prerequisites": "আগে যা জানা দরকার",
+    "whyImportant": "কেন লাগে",
+    "quickTake": "এক নজরে",
+    "easyExample": "সহজ উদাহরণ",
+    "boardUnderstanding": "আরেকটু বিস্তারিত",
+    "showBoard": "আরেকটু পড়ুন",
+    "hideBoard": "কম দেখান",
+    "hoverPause": "মাউস রাখলে থামে",
+    "realWorld": "বাস্তব উদাহরণ",
+    "codeExample": "কোড দেখুন",
+    "exercise": "নিজে চেষ্টা করুন",
+    "commonMistake": "যে ভুলটা সবাই করে",
+    "debugChallenge": "বাগ ধরুন",
+    "quiz": "কুইজ",
+    "nextTopic": "পরের টপিক",
+    "prevTopic": "আগের টপিক",
+    "backToModule": "মডিউলে ফিরে যান",
+    "difficulty": "লেভেল",
+    "time": "সময়",
+    "minutes": "মিনিট",
+    "beginner": "সহজ",
+    "intermediate": "মাঝারি",
+    "advanced": "কঠিন",
+    "play": "চালান",
+    "pause": "থামান",
+    "step": "ধাপ",
+    "prevStep": "আগে",
+    "nextStep": "পরে",
+    "reset": "আবার",
+    "checkAnswer": "চেক করুন",
+    "showSolution": "উত্তর দেখুন",
+    "correct": "সঠিক!",
+    "incorrect": "আবার চেষ্টা করুন",
+    "project": "মডিউল প্রজেক্ট",
+    "assessment": "টেস্ট",
+    "comingSoon": "শীঘ্রই আসছে",
+    "visualFlow": "দেখে বুঝুন"
+  },
+  "footer": {
+    "tagline": "দেখে শিখুন। সহজে মনে রাখুন।",
+    "rights": "StackLens"
+  }
+}

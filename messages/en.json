@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "title": "StackLens — Learn Visually",
+    "description": "JavaScript, Next.js, system design, and Docker — mindful learning with animations and flow."
+  },
+  "nav": {
+    "home": "Home",
+    "learn": "Learn",
+    "javascript": "JavaScript",
+    "docker": "Docker",
+    "roadmap": "Roadmap",
+    "tracks": "Tracks"
+  },
+  "hero": {
+    "brand": "StackLens",
+    "headline": "See the code. Keep the concept.",
+    "sub": "Every idea with animation, flow, and interactive practice — Bangla by default, English when you need it.",
+    "ctaPrimary": "Start Docker",
+    "ctaSecondary": "View roadmap"
+  },
+  "tracks": {
+    "title": "Learning tracks",
+    "subtitle": "Master the stack through visual flow",
+    "js": {
+      "title": "JavaScript",
+      "desc": "Beginner to advanced — 20 modules, 140 topics",
+      "status": "Available"
+    },
+    "next": {
+      "title": "Next.js",
+      "desc": "App Router, server components, full-stack patterns",
+      "status": "Soon"
+    },
+    "system": {
+      "title": "System Design",
+      "desc": "Scalable architecture through visual diagrams",
+      "status": "Soon"
+    },
+    "docker": {
+      "title": "Docker",
+      "desc": "Beginner to advanced — 20 modules, 250 topics",
+      "status": "Available"
+    }
+  },
+  "learn": {
+    "jsTitle": "JavaScript roadmap",
+    "jsSubtitle": "Learn in the right order — visually, with a project and assessment in every module",
+    "dockerTitle": "Docker roadmap",
+    "dockerSubtitle": "Containers from first principles to production — Compose, security, CI/CD, and orchestration intro",
+    "expectedOutput": "Expected output",
+    "commandDetails": "Command details",
+    "internalChanges": "What Docker changes internally",
+    "cleanup": "Safe cleanup",
+    "dockerfileLesson": "Dockerfile lesson",
+    "composeLesson": "Compose lesson",
+    "folderStructure": "Folder structure",
+    "brokenExample": "Broken example",
+    "security": "Security notes",
+    "requirements": "Requirements",
+    "validation": "Validation steps",
+    "failureScenarios": "Common failure scenarios",
+    "context": {
+      "development": "Development focus",
+      "production": "Production focus",
+      "both": "Dev + production"
+    },
+    "modules": "Modules",
+    "topics": "Topics",
+    "hours": "Hours",
+    "startModule": "Start module",
+    "continue": "Continue",
+    "prerequisites": "Prerequisites",
+    "whyImportant": "Why it matters",
+    "quickTake": "Quick take",
+    "easyExample": "Easy example",
+    "boardUnderstanding": "Broader understanding",
+    "showBoard": "Read the broader view",
+    "hideBoard": "Keep it short",
+    "hoverPause": "Pauses on hover",
+    "realWorld": "Real-world example",
+    "codeExample": "Code example",
+    "exercise": "Interactive exercise",
+    "commonMistake": "Common mistake",
+    "debugChallenge": "Debugging challenge",
+    "quiz": "Quiz",
+    "nextTopic": "Next topic",
+    "prevTopic": "Previous topic",
+    "backToModule": "Back to module",
+    "difficulty": "Level",
+    "time": "Time",
+    "minutes": "min",
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced",
+    "play": "Play",
+    "pause": "Pause",
+    "step": "Step",
+    "prevStep": "Prev",
+    "nextStep": "Next",
+    "reset": "Reset",
+    "checkAnswer": "Check answer",
+    "showSolution": "Show solution",
+    "correct": "Correct!",
+    "incorrect": "Try again",
+    "project": "Module project",
+    "assessment": "Assessment",
+    "comingSoon": "Coming soon",
+    "visualFlow": "Visual flow"
+  },
+  "footer": {
+    "tagline": "Learn visually. Master mindfully.",
+    "rights": "StackLens"
+  }
+}

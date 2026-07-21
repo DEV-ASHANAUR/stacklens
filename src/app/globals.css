@@ -1,26 +1,96 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #f3f6f4;
+  --bg-elevated: #ffffff;
+  --ink: #14201c;
+  --ink-muted: #5a6b64;
+  --line: #d5e0da;
+  --lens: #0d9488;
+  --lens-deep: #0f766e;
+  --lens-soft: #ccfbf1;
+  --amber: #d97706;
+  --amber-soft: #fef3c7;
+  --rose: #e11d48;
+  --rose-soft: #ffe4e6;
+  --forest: #166534;
+  --forest-soft: #dcfce7;
+  --glow: rgba(13, 148, 136, 0.18);
+  --shadow: 0 24px 60px rgba(20, 32, 28, 0.08);
+  --radius: 1.25rem;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--bg);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-lens: var(--lens);
+  --color-lens-deep: var(--lens-deep);
+  --color-lens-soft: var(--lens-soft);
+  --color-amber: var(--amber);
+  --color-amber-soft: var(--amber-soft);
+  --color-rose: var(--rose);
+  --color-rose-soft: var(--rose-soft);
+  --color-forest: var(--forest);
+  --color-forest-soft: var(--forest-soft);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-bengali: var(--font-bengali);
+  --font-mono: var(--font-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(13, 148, 136, 0.14), transparent 55%),
+    radial-gradient(900px 500px at 90% 0%, rgba(217, 119, 6, 0.1), transparent 50%),
+    radial-gradient(800px 500px at 50% 100%, rgba(22, 101, 52, 0.08), transparent 55%),
+    var(--bg);
+  font-family: var(--font-sans), var(--font-bengali), system-ui, sans-serif;
+}
+
+::selection {
+  background: var(--lens-soft);
+  color: var(--ink);
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-bengali), system-ui, sans-serif;
+}
+
+.font-bengali {
+  font-family: var(--font-bengali), var(--font-sans), system-ui, sans-serif;
+}
+
+.glass-panel {
+  background: color-mix(in srgb, var(--bg-elevated) 86%, transparent);
+  border: 1px solid color-mix(in srgb, var(--line) 80%, white);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(14px);
+}
+
+.lens-ring {
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--lens) 35%, transparent),
+    0 0 40px var(--glow);
+}
+
+.grid-fade {
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--line) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--line) 55%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at center, black 20%, transparent 75%);
 }
